@@ -31,7 +31,7 @@ return {
         function() require("fzf-lua").blines() end,
         { silent = true, desc = "Fuzzy find lines in all buffers" })
 
-      vim.keymap.set({ "n", "v", "i" }, "<Leader>h",
+      vim.keymap.set({ "n", "v" }, "<Leader>h",
         function() require("fzf-lua").git_bcommits() end,
         { silent = true, desc = "Fuzzy find buffer git commits" })
 

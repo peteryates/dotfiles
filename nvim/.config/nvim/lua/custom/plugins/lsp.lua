@@ -34,7 +34,18 @@ return {
     })
 
     vim.lsp.config('tflint', {})
-    vim.lsp.config('herb_ls', {})
+    vim.lsp.config('herb_ls', {
+      command = { "herb-language-server", "--stdio" },
+      root_markers = { ".herb.yml", "Gemfile", ".git" },
+      settings = {
+        languageServerHerb = {
+          linter = {
+            enabled = true,
+            fixOnSave = true,
+          },
+        },
+      },
+    })
     vim.lsp.config('yamlls', {
       settings = {
         yaml = {

@@ -34,6 +34,7 @@ vim.keymap.set({"i", "s"}, "<C-E>", function()
 end, {silent = true})
 
 ls.add_snippets('all', require('luasnip-emoji'))
+ls.add_snippets('all', { s({ trig = 'gh', dscr = 'GitHub' }, { t { 'GitHub' } }) })
 ls.add_snippets(
   "ruby",
   {

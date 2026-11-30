@@ -32,7 +32,7 @@ return {
         right_pad = 1,
         unchecked = {
           -- Replaces '[ ]' of 'task_list_marker_unchecked'.
-          icon = ' ',
+          icon = '    ',
           -- Highlight for the unchecked icon.
           highlight = 'RenderMarkdownUnchecked',
           -- Highlight for item associated with unchecked checkbox.
@@ -40,7 +40,7 @@ return {
         },
         checked = {
           -- Replaces '[x]' of 'task_list_marker_checked'.
-          icon = '󰄵 ',
+          icon = '󰄵    ',
           -- Highlight for the checked icon.
           highlight = 'RenderMarkdownChecked',
           -- Highlight for item associated with checked checkbox.
@@ -55,7 +55,7 @@ return {
         -- | scope_highlight | optional highlight for item associated with custom checkbox |
         -- stylua: ignore
         custom = {
-          todo = { raw = '[-]', rendered = '󰡖 ', highlight = 'RenderMarkdownTodo', scope_highlight = nil },
+          todo = { raw = '[-]', rendered = '󰡖    ', highlight = 'RenderMarkdownTodo', scope_highlight = nil },
         },
         -- Priority to assign to scope highlight.
         scope_priority = nil,

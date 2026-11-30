@@ -27,5 +27,6 @@
 --
 -- <M-C-Right>             Accept the next line of the current suggestion.
 -- <Plug>(copilot-accept-line)
+vim.g.copilot_no_tab_map = true
 vim.keymap.set('i', '<M-w>', '<Plug>(copilot-accept-word)')
 vim.keymap.set('i', '<M-l>', '<Plug>(copilot-accept-line)')
