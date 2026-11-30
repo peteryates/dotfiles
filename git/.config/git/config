@@ -37,12 +37,12 @@
 [tig]
 	line-graphics = utf-8
 
-[maintenance]
-	repo = /home/peter/projects/department-for-education/cpd/ecf2/
-	repo = /home/peter/projects/department-for-education/cpd/npq/
-	repo = /home/peter/projects/department-for-education/cpd/tte/
-	repo = /home/peter/projects/x-govuk/govuk-formbuilder/
-	repo = /home/peter/projects/x-govuk/govuk-components/
+; [maintenance]
+; 	repo = /home/peter/projects/department-for-education/cpd/ecf2/
+; 	repo = /home/peter/projects/department-for-education/cpd/npq/
+; 	repo = /home/peter/projects/department-for-education/cpd/tte/
+; 	repo = /home/peter/projects/x-govuk/govuk-formbuilder/
+; 	repo = /home/peter/projects/x-govuk/govuk-components/
 
 [log]
 	date = iso
